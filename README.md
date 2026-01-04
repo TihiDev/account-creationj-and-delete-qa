@@ -25,18 +25,4 @@ Ez a projekt **tanulási célú**, Playwright és JavaScript használatával ké
 
 ---
 
-## 🚀 Teszt folyamat
-
-1. Nyisd meg a főoldalt: `https://automationexercise.com/`  
-2. **Consent felugró kezelése**: ha megjelenik, kattints a “Consent” gombra  
-3. Navigálj a **Signup / Login** oldalra  
-4. Ellenőrizd, hogy a **New User Signup** szekció látható  
-5. Töltsd ki a **felhasználói adatokat** (név, email) és kattints a Signup gombra  
-6. Ellenőrizd, hogy az **Account Information** oldal megjelenik  
-7. Töltsd ki az összes kötelező adatot (jelszó, születési dátum, hírlevél, stb.)  
-8. Hozd létre a fiókot és ellenőrizd, hogy az **“ACCOUNT CREATED!”** üzenet látható  
-9. Kattints a **Continue** gombra és ellenőrizd, hogy a felhasználó **be van jelentkezve**  
-10. Töröld a fiókot és ellenőrizd, hogy az **“ACCOUNT DELETED!”** üzenet megjelenik  
-
----
 
